@@ -17,7 +17,7 @@ Utilizaremos a IDE Eclipse para o desenvolvimento deste app.
 
 Nós utilizaremos três camadas para organizar nosso código:
 
-	Controller - responsável por controlar o fluxo, enviar e receber as requisições;
+Controller - responsável por controlar o fluxo, enviar e receber as requisições;
 
 Model - onde conterá nossas entidades/classes/tabelas, que serão importantíssimas para a criação e validação da nossa regra de negócios;
 
