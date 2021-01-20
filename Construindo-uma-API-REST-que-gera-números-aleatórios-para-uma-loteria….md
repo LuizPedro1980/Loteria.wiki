@@ -2,11 +2,11 @@ Neste artigo, construiremos uma aplicação API REST que gera apostas para uma l
 
 Antes de colocar a mão na massa, gostaria de salientar o porquê da escolha de tais tecnologias:
 
-## Java - é uma linguagem de programação extremamente robusta, com várias bibliotecas disponíveis, na qual utilizarei como back-end;
+Java - é uma linguagem de programação extremamente robusta, com várias bibliotecas disponíveis, na qual utilizarei como back-end;
 
-## Spring Boot - é um framework para a plataforma java. A grande vantagem de utilizar este framework é que este encapsula muitas tarefas corriqueiras, otimizando o tempo e aumentando a produtividade;
+Spring Boot - é um framework para a plataforma java. A grande vantagem de utilizar este framework é que este encapsula muitas tarefas corriqueiras, otimizando o tempo e aumentando a produtividade;
 
-## JPA e Hibernate  - JPA  é uma API padrão da linguagem java que faz uma interface comum para framework de persistência de dados. E o framework que utilizarei será o Hibernate que faz o mapeamento objeto-relacional. A grande vantagem de utilizar essas duas tecnologias é que não precisaremos nos preocupar em escrever toda aquela sintaxe de banco de dados, criação de tabela e métodos de inserção, deleção e atualização, já que essas tecnologias transformam automaticamente entidades/classes em tabelas, e já vem encapsulados vários métodos comuns para desenvolvedores.
+JPA e Hibernate  - JPA  é uma API padrão da linguagem java que faz uma interface comum para framework de persistência de dados. E o framework que utilizarei será o Hibernate que faz o mapeamento objeto-relacional. A grande vantagem de utilizar essas duas tecnologias é que não precisaremos nos preocupar em escrever toda aquela sintaxe de banco de dados, criação de tabela e métodos de inserção, deleção e atualização, já que essas tecnologias transformam automaticamente entidades/classes em tabelas, e já vem encapsulados vários métodos comuns para desenvolvedores.
 
 Maven - O Maven é uma ferramenta de integração de projetos. É responsável por gerenciar dependências, controlar versão de artefatos, gerar relatórios de produtividade, garantir execução de testes e manter o nível de qualidade do código. A grande vantagem é a centralização das responsabilidades nessa ferramenta, ao invés de você ficar quebrando a cabeça para instalar bibliotecas de tecnologias diferentes.
 
